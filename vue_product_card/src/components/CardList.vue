@@ -12,7 +12,7 @@ const showModal = ref(false)
 const selectedProduct = ref(null)
 
 // Products
-const products = data // ✅ products define
+const products = data 
 
 //pagination data
 const currentpage = ref(1);
